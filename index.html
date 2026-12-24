@@ -1,1 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midnight State RP | SA-MP & open.mp</title>
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --card: #12141a;
+      --border: #1f232e;
+      --text: #e6e8ee;
+      --muted: #8b92a5;
+      --accent: #6c5ce7;
+      --accent-hover: #7d6ff0;
+    }
 
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 56px 0 36px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(108, 92, 231, 0.15);
+      color: #a29bfe;
+      border: 1px solid rgba(108, 92, 231, 0.3);
+      padding: 4px 12px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 480px;
+      margin: 0 auto 24px;
+    }
+
+    .ip-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+    }
+
+    .ip-box code {
+      font-family: monospace;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-small {
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      background: #1f232e;
+      color: var(--text);
+    }
+
+    .btn-small:hover {
+      background: #2b3040;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      background: var(--card);
+    }
+
+    section {
+      margin-top: 32px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    ul.rules {
+      list-style: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    ul.rules li {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    ul.rules li:last-child {
+      border-bottom: none;
+    }
+
+    ul.rules strong {
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 0 16px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="badge">● OPEN.MP / SA-MP MOBILE & PC</div>
+      <h1>Midnight State RP</h1>
+      <p>#NewChapter — Server roleplay dengan atmosfer kota malam, ekonomi seimbang, dan komunitas santai.</p>
+
+      <div class="ip-box">
+        <code id="server-ip">51.68.107.75:9555</code>
+        <button class="btn btn-small" onclick="copyIP()">Salin IP</button>
+      </div>
+
+      <div class="actions">
+        <a href="https://discord.gg/link-discord-kamu" class="btn" target="_blank">Gabung Discord</a>
+        <a href="#rules" class="btn btn-outline">Baca Rules</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Fitur Utama</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Sistem Bisnis & Toko</h3>
+          <p>Miliki dan kelola bisnis pribadi untuk membangun ekonomi karaktermu.</p>
+        </div>
+        <div class="card">
+          <h3>Kendaraan & Kontrol</h3>
+          <p>Sistem /engine dan /lock responsif dengan optimasi penuh untuk pemain Mobile & PC.</p>
+        </div>
+        <div class="card">
+          <h3>Update Aktif</h3>
+          <p>Berjalan di atas open.mp yang stabil dengan pengembangan fitur rutin.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules">
+      <h2>Aturan Dasar (Rules)</h2>
+      <ul class="rules">
+        <li><strong>Respect:</strong> Saling menghargai antar pemain dan admin di dalam maupun luar IC.</li>
+        <li><strong>No Cheat / Exploit:</strong> Penggunaan mod ilegal atau memanfaatkan bug akan dikenakan sanksi tegas.</li>
+        <li><strong>Roleplay Realistis:</strong> Ikuti alur cerita karakter (IC) dan hindari Non-RP Behaviour.</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Midnight State RP — Managed by Luxen
+    </footer>
+  </div>
+
+  <script>
+    function copyIP() {
+      const ip = document.getElementById('server-ip').innerText;
+      navigator.clipboard.writeText(ip).then(() => {
+        const btn = document.querySelector('.btn-small');
+        btn.innerText = 'Tersalin!';
+        setTimeout(() => { btn.innerText = 'Salin IP'; }, 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>
